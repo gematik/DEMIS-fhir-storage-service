@@ -1,6 +1,14 @@
 <img align="right" width="250" height="47" src="media/Gematik_Logo_Flag.png" alt="gematik GmbH Logo"/> <br/> 
  
 # Release notes
+## Release 1.5.1
+- arranged jvm options
+- fixed handling of falsy custom environment variables (false, 0) in helm chart
+- updated docker base image to gematik1/osadl-alpine-openjdk25-jre:1.1.4
+- updated spring-parent to 4.1.20
+- added VEX documents to repository
+- Updated minor/patch versions of dependencies
+
 ## Release 1.5.0
 - added prometheus pod annotations to purger helm chart
 - upgraded to spring boot 4

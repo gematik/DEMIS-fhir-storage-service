@@ -28,7 +28,7 @@ secret:
 # Environment Variables to be defined
 customEnvVars:
   TZ: "Europe/Berlin"
-  JAVA_TOOL_OPTIONS: "-XX:ActiveProcessorCount=2 -XX:MaxRAMPercentage=50.0 -XX:MaxMetaspaceSize=160m -XX:+UseG1GC"
+  JAVA_TOOL_OPTIONS: "-XX:ActiveProcessorCount=2 -XX:MaxRAMPercentage=30.0 -XX:MaxMetaspaceSize=160m -XX:+UseG1GC"
   DB_URL: "jdbc:postgresql://pgbouncer.demis.svc.cluster.local/fhir-storage"
   DB_USER: fhir-storage-reader
   FEATURE_FLAG_MOVE_ERROR_ID_TO_DIAGNOSTICS: "false"
