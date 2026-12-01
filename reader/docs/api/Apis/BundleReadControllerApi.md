@@ -10,7 +10,7 @@ All URIs are relative to *http://localhost*
 
 <a name="findById"></a>
 # **findById**
-> Object findById(headers, id)
+> Object findById(id)
 
 
 
@@ -18,7 +18,6 @@ All URIs are relative to *http://localhost*
 
 |Name | Type | Description  | Notes |
 |------------- | ------------- | ------------- | -------------|
-| **headers** | [**HttpHeaders**](../Models/.md)|  | [default to null] |
 | **id** | **UUID**|  | [default to null] |
 
 ### Return type
@@ -36,7 +35,7 @@ No authorization required
 
 <a name="search"></a>
 # **search**
-> Object search(headers, requestParams)
+> Object search(requestParams)
 
 
 
@@ -44,7 +43,6 @@ No authorization required
 
 |Name | Type | Description  | Notes |
 |------------- | ------------- | ------------- | -------------|
-| **headers** | [**HttpHeaders**](../Models/.md)|  | [default to null] |
 | **requestParams** | [**MultiValueMapStringString**](../Models/List.md)|  | [default to null] |
 
 ### Return type

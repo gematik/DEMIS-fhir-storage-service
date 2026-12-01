@@ -4,11 +4,11 @@
   <parent>
     <groupId>de.gematik.demis</groupId>
     <artifactId>spring-parent</artifactId>
-    <version>4.0.6</version>
+    <version>4.1.20</version>
     <relativePath></relativePath><!-- lookup parent from repository -->
   </parent>
   <artifactId>fhir-storage-service</artifactId>
-  <version>1.5.0-SNAPSHOT</version>
+  <version>1.5.1-SNAPSHOT</version>
   <name>fhir-storage-service</name>
   <packaging>pom</packaging>
   <description>DEMIS Services for storing and reading FHIR bundle Resources</description>
@@ -19,7 +19,7 @@
     </license>
   </licenses>
   <properties>
-    <checker-qual.version>3.49.4</checker-qual.version>
+    <checker-qual.version>3.55.1</checker-qual.version>
     <openapi-generator.inputSpec>${project.build.directory}/spec/api-spec.yaml</openapi-generator.inputSpec>
     <sonar.sarifReportPaths>sast-report/sast.sarif</sonar.sarifReportPaths>
   </properties>
@@ -37,7 +37,7 @@
       <dependency>
         <groupId>de.gematik.demis</groupId>
         <artifactId>spring-parent</artifactId>
-        <version>4.0.3</version>
+        <version>4.1.19</version>
         <classifier>tests</classifier>
         <type>test-jar</type>
       </dependency>

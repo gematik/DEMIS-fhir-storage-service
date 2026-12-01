@@ -33,7 +33,7 @@ secret:
 # Environment Variables to be defined
 customEnvVars:
   TZ: "Europe/Berlin"
-  JAVA_TOOL_OPTIONS: "-XX:ActiveProcessorCount=2 -XX:MaxRAMPercentage=40.0 -XX:MaxMetaspaceSize=160m -XX:+UseG1GC"
+  JAVA_TOOL_OPTIONS: "-XX:ActiveProcessorCount=2 -XX:MaxRAMPercentage=25.0 -XX:MaxMetaspaceSize=160m -XX:+UseG1GC"
   DB_URL: "jdbc:postgresql://pgbouncer.demis.svc.cluster.local/fhir-storage"
   DB_USER: fhir-storage-writer
   SPRING_LIQUIBASE_ENABLED: false

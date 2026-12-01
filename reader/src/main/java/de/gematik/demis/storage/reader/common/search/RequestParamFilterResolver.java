@@ -34,7 +34,6 @@ import static de.gematik.demis.storage.reader.api.ParameterNames.PARAM_SOURCE;
 import static de.gematik.demis.storage.reader.api.ParameterNames.PARAM_TAG;
 import static de.gematik.demis.storage.reader.error.ErrorCode.INVALID_FILTER;
 
-import ca.uhn.fhir.parser.DataFormatException;
 import ca.uhn.fhir.rest.api.QualifiedParamList;
 import ca.uhn.fhir.rest.param.DateRangeParam;
 import ca.uhn.fhir.rest.param.TokenParam;
@@ -94,7 +93,9 @@ public class RequestParamFilterResolver<F extends Filter> {
     final DateRangeParam dateRangeParam = new DateRangeParam();
     try {
       dateRangeParam.setValuesAsQueryTokens(null, null, params);
-    } catch (final InvalidRequestException | DataFormatException ex) {
+    } catch (
+        final InvalidRequestException
+            ex) { // also covers DataFormatException (subclass since HAPI 8.10)
       throw INVALID_FILTER.exception(ex.getMessage());
     }
     filter.setLastUpdatedLowerBound(toOffsetDataTime(dateRangeParam.getLowerBoundAsInstant()));
